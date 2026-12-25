@@ -1,0 +1,608 @@
+{
+  "service": "ТендерОпора AI (TenderOpora AI)",
+  "url": "https://tenderopora.ru/ai",
+  "pricingModel": "Pay-per-use without subscription (from 190 RUB) + free express check; -10% bundle discount for 3+ checks",
+  "totalSpecializedChecks": 75,
+  "items": [
+    {
+      "sku": "tz-equipment-match",
+      "group": "ТЗ и характеристики",
+      "title": "Сверка оборудования с ТЗ и ООЗ",
+      "priceRub": 390,
+      "description": "Построчная проверка характеристик вашего оборудования против требований ТЗ.",
+      "url": "https://tenderopora.ru/ai/uslugi/tz-equipment-match"
+    },
+    {
+      "sku": "tz-tailoring-check",
+      "group": "ТЗ и характеристики",
+      "title": "Поиск «заточки» ТЗ под одного поставщика",
+      "priceRub": 390,
+      "description": "Необоснованные бренды, эксклюзивные ГОСТы и избыточные требования.",
+      "url": "https://tenderopora.ru/ai/uslugi/tz-tailoring-check"
+    },
+    {
+      "sku": "tz-natrezhim-1875",
+      "group": "ТЗ и характеристики",
+      "title": "Проверка нацрежима по ПП № 1875",
+      "priceRub": 390,
+      "description": "Запреты, ограничения, преимущества и требования к реестровым записям.",
+      "url": "https://tenderopora.ru/ai/uslugi/tz-natrezhim-1875"
+    },
+    {
+      "sku": "tz-ktru-check",
+      "group": "ТЗ и характеристики",
+      "title": "Проверка характеристик по КТРУ и ГОСТ",
+      "priceRub": 290,
+      "description": "Поиск противоречий между КТРУ, описанием объекта и ссылочными ГОСТами.",
+      "url": "https://tenderopora.ru/ai/uslugi/tz-ktru-check"
+    },
+    {
+      "sku": "tz-equivalent-map",
+      "group": "ТЗ и характеристики",
+      "title": "Подбор обоснования эквивалентности",
+      "priceRub": 390,
+      "description": "Помощь в формулировке параметров эквивалентного товара без риска отклонения.",
+      "url": "https://tenderopora.ru/ai/uslugi/tz-equivalent-map"
+    },
+    {
+      "sku": "tz-licenses-sro",
+      "group": "ТЗ и характеристики",
+      "title": "Проверка допусков, СРО и лицензий",
+      "priceRub": 250,
+      "description": "Извлечение всех обязательных лицензий, СРО, РУ и сертификатов из закупки.",
+      "url": "https://tenderopora.ru/ai/uslugi/tz-licenses-sro"
+    },
+    {
+      "sku": "tz-2571-prequal",
+      "group": "ТЗ и характеристики",
+      "title": "Проверка доптребований по ПП № 2571",
+      "priceRub": 290,
+      "description": "Какой опыт, сумма исполненных контрактов и подтверждающие акты нужны.",
+      "url": "https://tenderopora.ru/ai/uslugi/tz-2571-prequal"
+    },
+    {
+      "sku": "tz-medical-goods",
+      "group": "ТЗ и характеристики",
+      "title": "Разбор ТЗ на медизделия и расходники",
+      "priceRub": 390,
+      "description": "Проверка регистрационных удостоверений, КТРУ, упаковки и сроков годности.",
+      "url": "https://tenderopora.ru/ai/uslugi/tz-medical-goods"
+    },
+    {
+      "sku": "tz-it-software",
+      "group": "ТЗ и характеристики",
+      "title": "Разбор ТЗ на ИТ, ПО и оргтехнику",
+      "priceRub": 350,
+      "description": "Реестр российского ПО, совместимость, гарантия и параметры комплектующих.",
+      "url": "https://tenderopora.ru/ai/uslugi/tz-it-software"
+    },
+    {
+      "sku": "tz-delivery-terms",
+      "group": "ТЗ и характеристики",
+      "title": "Карта сроков, адресов и условий поставки",
+      "priceRub": 250,
+      "description": "Выборка всех этапов, графиков, тары, монтажа и пусконаладки из ТЗ.",
+      "url": "https://tenderopora.ru/ai/uslugi/tz-delivery-terms"
+    },
+    {
+      "sku": "bid-fill-forms",
+      "group": "Заявки и формы",
+      "title": "Заполнение форм заявки по карточке фирмы",
+      "priceRub": 490,
+      "description": "Сопоставление форм заказчика с вашими реквизитами из ЕГРЮЛ и карточки.",
+      "url": "https://tenderopora.ru/ai/uslugi/bid-fill-forms"
+    },
+    {
+      "sku": "bid-checklist-44",
+      "group": "Заявки и формы",
+      "title": "Чек-лист состава заявки по 44-ФЗ",
+      "priceRub": 250,
+      "description": "Полный перечень документов, согласий и деклараций для подачи на ЭТП.",
+      "url": "https://tenderopora.ru/ai/uslugi/bid-checklist-44"
+    },
+    {
+      "sku": "bid-checklist-223",
+      "group": "Заявки и формы",
+      "title": "Чек-лист состава заявки по 223-ФЗ",
+      "priceRub": 350,
+      "description": "Требования Положения о закупке, формы анкеты, МСП и критерии оценки.",
+      "url": "https://tenderopora.ru/ai/uslugi/bid-checklist-223"
+    },
+    {
+      "sku": "bid-rejection-audit",
+      "group": "Заявки и формы",
+      "title": "Аудит протокола отклонения заявки",
+      "priceRub": 450,
+      "description": "Проверка законности причин отклонения комиссии по 44-ФЗ или 223-ФЗ.",
+      "url": "https://tenderopora.ru/ai/uslugi/bid-rejection-audit"
+    },
+    {
+      "sku": "bid-clarification-req",
+      "group": "Заявки и формы",
+      "title": "Проект запроса разъяснений заказчику",
+      "priceRub": 350,
+      "description": "Готовый текст официального запроса по спорным пунктам ТЗ и контракта.",
+      "url": "https://tenderopora.ru/ai/uslugi/bid-clarification-req"
+    },
+    {
+      "sku": "bid-scoring-calc",
+      "group": "Заявки и формы",
+      "title": "Разбор неценовых критериев оценки (ПП 2604)",
+      "priceRub": 390,
+      "description": "Как начисляются баллы за опыт, квалификацию и какие контракты дадут максимум.",
+      "url": "https://tenderopora.ru/ai/uslugi/bid-scoring-calc"
+    },
+    {
+      "sku": "bid-antidumping-37",
+      "group": "Заявки и формы",
+      "title": "Обоснование антидемпинга по ст. 37 44-ФЗ",
+      "priceRub": 290,
+      "description": "Расчёт повышенного обеспечения или подтверждение добросовестности 3 контрактами.",
+      "url": "https://tenderopora.ru/ai/uslugi/bid-antidumping-37"
+    },
+    {
+      "sku": "bid-beneficiaries",
+      "group": "Заявки и формы",
+      "title": "Справка о цепочке собственников (223-ФЗ / B2B)",
+      "priceRub": 290,
+      "description": "Формирование структуры сведений о бенефициарах по карточке/ЕГРЮЛ.",
+      "url": "https://tenderopora.ru/ai/uslugi/bid-beneficiaries"
+    },
+    {
+      "sku": "bid-commercial-anketa",
+      "group": "Заявки и формы",
+      "title": "Заполнение анкеты СБ для коммерческого тендера",
+      "priceRub": 390,
+      "description": "Подготовка ответов и пакета подтверждений по требованиям корпоративной СБ.",
+      "url": "https://tenderopora.ru/ai/uslugi/bid-commercial-anketa"
+    },
+    {
+      "sku": "bid-fas-draft",
+      "group": "Заявки и формы",
+      "title": "Черновик жалобы в УФАС на документацию",
+      "priceRub": 590,
+      "description": "Структурированный проект жалобы по нарушениям ТЗ, нацрежима или сроков.",
+      "url": "https://tenderopora.ru/ai/uslugi/bid-fas-draft"
+    },
+    {
+      "sku": "price-food-recalc",
+      "group": "Цены, продукты и НДС",
+      "title": "Пересчёт спецификации на продукты питания",
+      "priceRub": 350,
+      "description": "Пересчёт фасовки, кг/л/шт, ГОСТов, сроков годности и итогов по закупке.",
+      "url": "https://tenderopora.ru/ai/uslugi/price-food-recalc"
+    },
+    {
+      "sku": "price-vat-usn",
+      "group": "Цены, продукты и НДС",
+      "title": "Пересчёт цен с НДС (22%/10%) и УСН (5%/7%/без)",
+      "priceRub": 290,
+      "description": "Проверка налоговой нагрузки и пересчёт спецификации под ваш режим.",
+      "url": "https://tenderopora.ru/ai/uslugi/price-vat-usn"
+    },
+    {
+      "sku": "price-auction-drop",
+      "group": "Цены, продукты и НДС",
+      "title": "Пропорциональное снижение цен после аукциона",
+      "priceRub": 290,
+      "description": "Расчёт новых цен за единицу с сохранением копеечного итога контракта.",
+      "url": "https://tenderopora.ru/ai/uslugi/price-auction-drop"
+    },
+    {
+      "sku": "price-nmck-audit",
+      "group": "Цены, продукты и НДС",
+      "title": "Проверка обоснования НМЦК заказчика",
+      "priceRub": 290,
+      "description": "Сверка формул расчёта НМЦК, коэффициента вариации и единиц измерения.",
+      "url": "https://tenderopora.ru/ai/uslugi/price-nmck-audit"
+    },
+    {
+      "sku": "price-margin-risk",
+      "group": "Цены, продукты и НДС",
+      "title": "Поиск скрытых затрат в цене контракта",
+      "priceRub": 290,
+      "description": "Доставка, разгрузка, монтаж, поверка, утилизация и гарантийный сервис.",
+      "url": "https://tenderopora.ru/ai/uslugi/price-margin-risk"
+    },
+    {
+      "sku": "price-fuel-gost",
+      "group": "Цены, продукты и НДС",
+      "title": "Сверка цен и объёмов на ГСМ, топливо, уголь",
+      "priceRub": 290,
+      "description": "Проверка формулы цены, плотности, марок и условий выборки по талонам/АЗС.",
+      "url": "https://tenderopora.ru/ai/uslugi/price-fuel-gost"
+    },
+    {
+      "sku": "price-security-calc",
+      "group": "Цены, продукты и НДС",
+      "title": "Расчёт всех обеспечений и гарантийных удержаний",
+      "priceRub": 250,
+      "description": "Обеспечение заявки, ОИК, гарантийные обязательства и казначейский счёт.",
+      "url": "https://tenderopora.ru/ai/uslugi/price-security-calc"
+    },
+    {
+      "sku": "price-fx-index",
+      "group": "Цены, продукты и НДС",
+      "title": "Анализ валютных и инфляционных оговорок",
+      "priceRub": 290,
+      "description": "Риски роста закупочной цены и возможности пересмотра цены контракта.",
+      "url": "https://tenderopora.ru/ai/uslugi/price-fx-index"
+    },
+    {
+      "sku": "price-unit-mismatch",
+      "group": "Цены, продукты и НДС",
+      "title": "Сверка единиц измерения (упак / шт / кг / м2)",
+      "priceRub": 250,
+      "description": "Выявление путаницы между кратной упаковкой и базовой единицей в спецификации.",
+      "url": "https://tenderopora.ru/ai/uslugi/price-unit-mismatch"
+    },
+    {
+      "sku": "price-penalty-calc",
+      "group": "Цены, продукты и НДС",
+      "title": "Проверка расчёта неустойки и пеней заказчика",
+      "priceRub": 290,
+      "description": "Сверка дней просрочки, ключевой ставки и базы начисления по этапу.",
+      "url": "https://tenderopora.ru/ai/uslugi/price-penalty-calc"
+    },
+    {
+      "sku": "gk-risk-audit",
+      "group": "Госконтракты и исполнение",
+      "title": "Полный аудит проекта госконтракта (44-ФЗ / 223-ФЗ)",
+      "priceRub": 390,
+      "description": "Скрытые штрафы, односторонний отказ, сроки приёмки и оплаты.",
+      "url": "https://tenderopora.ru/ai/uslugi/gk-risk-audit"
+    },
+    {
+      "sku": "gk-disagreement-protocol",
+      "group": "Госконтракты и исполнение",
+      "title": "Протокол разногласий к проекту контракта",
+      "priceRub": 490,
+      "description": "Выявление технических ошибок и расхождений с заявкой + готовая таблица правок.",
+      "url": "https://tenderopora.ru/ai/uslugi/gk-disagreement-protocol"
+    },
+    {
+      "sku": "gk-bank-guarantee",
+      "group": "Госконтракты и исполнение",
+      "title": "Проверка текста независимой гарантии (ПП № 1005)",
+      "priceRub": 390,
+      "description": "Сверка проекта гарантии банка с требованиями извещения и типовой формы.",
+      "url": "https://tenderopora.ru/ai/uslugi/gk-bank-guarantee"
+    },
+    {
+      "sku": "gk-penalty-writeoff-783",
+      "group": "Госконтракты и исполнение",
+      "title": "Заявление о списании пеней по ПП РФ № 783",
+      "priceRub": 490,
+      "description": "Проверка оснований списания неустойки (5% / 20%) и готовый текст обращения.",
+      "url": "https://tenderopora.ru/ai/uslugi/gk-penalty-writeoff-783"
+    },
+    {
+      "sku": "gk-claim-reply",
+      "group": "Госконтракты и исполнение",
+      "title": "Мотивированный ответ на претензию заказчика",
+      "priceRub": 490,
+      "description": "Анализ претензии, фиксация встречных нарушений заказчика и защита.",
+      "url": "https://tenderopora.ru/ai/uslugi/gk-claim-reply"
+    },
+    {
+      "sku": "gk-unilateral-defense",
+      "group": "Госконтракты и исполнение",
+      "title": "Защита от одностороннего отказа и РНП",
+      "priceRub": 590,
+      "description": "Пошаговый разбор уведомления об отказе и подготовка возражений для УФАС.",
+      "url": "https://tenderopora.ru/ai/uslugi/gk-unilateral-defense"
+    },
+    {
+      "sku": "gk-better-goods",
+      "group": "Госконтракты и исполнение",
+      "title": "Письмо о замене товара на улучшенный (ч. 7 ст. 95)",
+      "priceRub": 390,
+      "description": "Сравнение старых и новых характеристик и проект допсоглашения о замене.",
+      "url": "https://tenderopora.ru/ai/uslugi/gk-better-goods"
+    },
+    {
+      "sku": "gk-eis-acceptance",
+      "group": "Госконтракты и исполнение",
+      "title": "Проверка УПД и акта перед электронной приёмкой",
+      "priceRub": 290,
+      "description": "Сверка наименований, кодов ОКПД2, КТРУ, стран происхождения и сумм.",
+      "url": "https://tenderopora.ru/ai/uslugi/gk-eis-acceptance"
+    },
+    {
+      "sku": "gk-payment-delay",
+      "group": "Госконтракты и исполнение",
+      "title": "Претензия за просрочку оплаты по госконтракту",
+      "priceRub": 390,
+      "description": "Фиксация даты приёмки, срока оплаты и расчёт процентов/неустойки.",
+      "url": "https://tenderopora.ru/ai/uslugi/gk-payment-delay"
+    },
+    {
+      "sku": "gk-mutual-termination",
+      "group": "Госконтракты и исполнение",
+      "title": "Соглашение о расторжении по соглашению сторон",
+      "priceRub": 390,
+      "description": "Проверка закрытых объёмов и проект текста о прекращении обязательств без РНП.",
+      "url": "https://tenderopora.ru/ai/uslugi/gk-mutual-termination"
+    },
+    {
+      "sku": "gk-treasury-275",
+      "group": "Госконтракты и исполнение",
+      "title": "Риски казначейского сопровождения и 275-ФЗ",
+      "priceRub": 390,
+      "description": "Проверка контракта на раздельный учёт, запреты трат и спецсчета.",
+      "url": "https://tenderopora.ru/ai/uslugi/gk-treasury-275"
+    },
+    {
+      "sku": "gk-223-terms",
+      "group": "Госконтракты и исполнение",
+      "title": "Ловушки договора по 223-ФЗ для поставщика",
+      "priceRub": 390,
+      "description": "Несимметричная ответственность, длинная отсрочка оплаты и порядок приёмки.",
+      "url": "https://tenderopora.ru/ai/uslugi/gk-223-terms"
+    },
+    {
+      "sku": "smeta-math",
+      "group": "Сметы и стройка",
+      "title": "Проверка арифметики сметы",
+      "priceRub": 290,
+      "description": "Пересчёт сумм, количеств и итогов по исходной таблице.",
+      "url": "https://tenderopora.ru/ai/uslugi/smeta-math"
+    },
+    {
+      "sku": "smeta-duplicates",
+      "group": "Сметы и стройка",
+      "title": "Поиск дублей в смете",
+      "priceRub": 290,
+      "description": "Похожие позиции и возможный повтор работ или материалов.",
+      "url": "https://tenderopora.ru/ai/uslugi/smeta-duplicates"
+    },
+    {
+      "sku": "smeta-versions",
+      "group": "Сметы и стройка",
+      "title": "Сравнение двух смет",
+      "priceRub": 390,
+      "description": "Изменения объёмов, сумм и наименований между версиями.",
+      "url": "https://tenderopora.ru/ai/uslugi/smeta-versions"
+    },
+    {
+      "sku": "smeta-act",
+      "group": "Сметы и стройка",
+      "title": "Сверка сметы и акта (КС-2)",
+      "priceRub": 350,
+      "description": "Сопоставление позиций, объёмов и сумм двух документов.",
+      "url": "https://tenderopora.ru/ai/uslugi/smeta-act"
+    },
+    {
+      "sku": "smeta-summary",
+      "group": "Сметы и стройка",
+      "title": "Краткий разбор сметы по разделам",
+      "priceRub": 250,
+      "description": "Структура расходов и позиции, требующие уточнения.",
+      "url": "https://tenderopora.ru/ai/uslugi/smeta-summary"
+    },
+    {
+      "sku": "smeta-vor-check",
+      "group": "Сметы и стройка",
+      "title": "Сверка ведомости объёмов работ (ВОР) со сметой",
+      "priceRub": 390,
+      "description": "Поиск работ из ВОР, забытых в смете или отличающихся по объёму.",
+      "url": "https://tenderopora.ru/ai/uslugi/smeta-vor-check"
+    },
+    {
+      "sku": "smeta-ks2-ks3",
+      "group": "Сметы и стройка",
+      "title": "Проверка комплекта КС-2 и КС-3 перед сдачей",
+      "priceRub": 350,
+      "description": "Сходимость итогов, коэффициентов, удержаний и реквизитов сторон.",
+      "url": "https://tenderopora.ru/ai/uslugi/smeta-ks2-ks3"
+    },
+    {
+      "sku": "smeta-materials-list",
+      "group": "Сметы и стройка",
+      "title": "Выборка всех материалов и оборудования из сметы",
+      "priceRub": 290,
+      "description": "Единая ведомость материалов с объёмами для запроса цен у поставщиков.",
+      "url": "https://tenderopora.ru/ai/uslugi/smeta-materials-list"
+    },
+    {
+      "sku": "kp-compare",
+      "group": "Коммерческие предложения",
+      "title": "Сравнение коммерческих предложений",
+      "priceRub": 290,
+      "description": "Цена, сроки, комплектация и условия нескольких КП.",
+      "url": "https://tenderopora.ru/ai/uslugi/kp-compare"
+    },
+    {
+      "sku": "kp-spec",
+      "group": "Коммерческие предложения",
+      "title": "Сверка КП с техническим заданием",
+      "priceRub": 290,
+      "description": "Проверка наличия требуемых параметров в предложении.",
+      "url": "https://tenderopora.ru/ai/uslugi/kp-spec"
+    },
+    {
+      "sku": "kp-questions",
+      "group": "Коммерческие предложения",
+      "title": "Вопросы поставщику по КП",
+      "priceRub": 190,
+      "description": "Что требуется уточнить перед выбором предложения.",
+      "url": "https://tenderopora.ru/ai/uslugi/kp-questions"
+    },
+    {
+      "sku": "kp-totals",
+      "group": "Коммерческие предложения",
+      "title": "Пересчёт суммы предложения",
+      "priceRub": 190,
+      "description": "Проверка умножений, скидок и итоговой суммы.",
+      "url": "https://tenderopora.ru/ai/uslugi/kp-totals"
+    },
+    {
+      "sku": "kp-summary",
+      "group": "Коммерческие предложения",
+      "title": "Краткое резюме КП",
+      "priceRub": 190,
+      "description": "Цена, поставка, оплата, ограничения, гарантии.",
+      "url": "https://tenderopora.ru/ai/uslugi/kp-summary"
+    },
+    {
+      "sku": "contract-summary",
+      "group": "Договоры",
+      "title": "Краткое содержание договора",
+      "priceRub": 250,
+      "description": "Предмет, стоимость, сроки и основные обязательства.",
+      "url": "https://tenderopora.ru/ai/uslugi/contract-summary"
+    },
+    {
+      "sku": "contract-diff",
+      "group": "Договоры",
+      "title": "Сравнение редакций договора",
+      "priceRub": 390,
+      "description": "Изменённые и исключённые условия двух версий.",
+      "url": "https://tenderopora.ru/ai/uslugi/contract-diff"
+    },
+    {
+      "sku": "contract-dates",
+      "group": "Договоры",
+      "title": "Извлечь сроки из договора",
+      "priceRub": 190,
+      "description": "Найти все даты, сроки исполнения и оплаты.",
+      "url": "https://tenderopora.ru/ai/uslugi/contract-dates"
+    },
+    {
+      "sku": "contract-obligations",
+      "group": "Договоры",
+      "title": "Список обязанностей сторон",
+      "priceRub": 250,
+      "description": "Кто, что и в какие сроки должен сделать.",
+      "url": "https://tenderopora.ru/ai/uslugi/contract-obligations"
+    },
+    {
+      "sku": "contract-annex",
+      "group": "Договоры",
+      "title": "Сверка договора и приложения",
+      "priceRub": 290,
+      "description": "Поиск различий в суммах, сроках, позициях и реквизитах.",
+      "url": "https://tenderopora.ru/ai/uslugi/contract-annex"
+    },
+    {
+      "sku": "invoice-details",
+      "group": "Счета и документы",
+      "title": "Проверка реквизитов счёта",
+      "priceRub": 190,
+      "description": "Проверка заполнения реквизитов, без сверки с реестрами.",
+      "url": "https://tenderopora.ru/ai/uslugi/invoice-details"
+    },
+    {
+      "sku": "invoice-contract",
+      "group": "Счета и документы",
+      "title": "Сверка счёта с договором",
+      "priceRub": 290,
+      "description": "Суммы, услуги, реквизиты, номера и даты.",
+      "url": "https://tenderopora.ru/ai/uslugi/invoice-contract"
+    },
+    {
+      "sku": "invoice-delivery",
+      "group": "Счета и документы",
+      "title": "Сверка счёта и накладной",
+      "priceRub": 250,
+      "description": "Номенклатура, количество, цена и суммы.",
+      "url": "https://tenderopora.ru/ai/uslugi/invoice-delivery"
+    },
+    {
+      "sku": "pricelist-compare",
+      "group": "Счета и документы",
+      "title": "Сравнение двух прайс-листов",
+      "priceRub": 290,
+      "description": "Разница цен для совпадающих позиций.",
+      "url": "https://tenderopora.ru/ai/uslugi/pricelist-compare"
+    },
+    {
+      "sku": "act-compare",
+      "group": "Счета и документы",
+      "title": "Сверка акта и счёта",
+      "priceRub": 250,
+      "description": "Найти расхождения по суммам и работам.",
+      "url": "https://tenderopora.ru/ai/uslugi/act-compare"
+    },
+    {
+      "sku": "doc-summary",
+      "group": "Тексты и таблицы",
+      "title": "Краткий пересказ документа",
+      "priceRub": 190,
+      "description": "Сжатое содержание длинного тендерного документа.",
+      "url": "https://tenderopora.ru/ai/uslugi/doc-summary"
+    },
+    {
+      "sku": "doc-structure",
+      "group": "Тексты и таблицы",
+      "title": "Структурировать документ",
+      "priceRub": 190,
+      "description": "Сделать разделы и подзаголовки из текста.",
+      "url": "https://tenderopora.ru/ai/uslugi/doc-structure"
+    },
+    {
+      "sku": "doc-proofread",
+      "group": "Тексты и таблицы",
+      "title": "Исправить текст заявки/письма",
+      "priceRub": 190,
+      "description": "Орфография, пунктуация и деловой стиль без искажения фактов.",
+      "url": "https://tenderopora.ru/ai/uslugi/doc-proofread"
+    },
+    {
+      "sku": "doc-questions",
+      "group": "Тексты и таблицы",
+      "title": "Ответы по документу",
+      "priceRub": 190,
+      "description": "Пять ключевых вопросов к загруженному документу.",
+      "url": "https://tenderopora.ru/ai/uslugi/doc-questions"
+    },
+    {
+      "sku": "doc-fields",
+      "group": "Тексты и таблицы",
+      "title": "Извлечь данные в таблицу",
+      "priceRub": 290,
+      "description": "Даты, суммы, наименования и другие поля из текста.",
+      "url": "https://tenderopora.ru/ai/uslugi/doc-fields"
+    },
+    {
+      "sku": "project-summary",
+      "group": "Проектная документация",
+      "title": "Резюме проектной документации",
+      "priceRub": 390,
+      "description": "Краткое описание разделов, объектов и работ.",
+      "url": "https://tenderopora.ru/ai/uslugi/project-summary"
+    },
+    {
+      "sku": "project-checklist",
+      "group": "Проектная документация",
+      "title": "Перечень работ и материалов из проекта",
+      "priceRub": 390,
+      "description": "Извлечь упомянутые работы и материалы из документации.",
+      "url": "https://tenderopora.ru/ai/uslugi/project-checklist"
+    },
+    {
+      "sku": "project-compare",
+      "group": "Проектная документация",
+      "title": "Сравнение редакций проекта",
+      "priceRub": 550,
+      "description": "Сопоставление текстовых разделов двух версий.",
+      "url": "https://tenderopora.ru/ai/uslugi/project-compare"
+    },
+    {
+      "sku": "project-sections",
+      "group": "Проектная документация",
+      "title": "Оглавление и структура проекта",
+      "priceRub": 290,
+      "description": "Найти разделы, приложения и ссылки.",
+      "url": "https://tenderopora.ru/ai/uslugi/project-sections"
+    },
+    {
+      "sku": "project-questions",
+      "group": "Проектная документация",
+      "title": "Вопросы по проекту (пробелы и коллизии)",
+      "priceRub": 290,
+      "description": "Выявить неполноту и неоднозначности в исходных данных.",
+      "url": "https://tenderopora.ru/ai/uslugi/project-questions"
+    }
+  ]
+}
