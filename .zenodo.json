@@ -1,10 +1,10 @@
 {
   "title": "Awesome Russian Public Procurement (44-FZ & 223-FZ): Structured Bibliography, Publications Registry, and AI Audit Tools Index",
   "upload_type": "other",
-  "description": "<p>Structured open bibliography and machine-readable knowledge graph covering Russian public procurement law (44-FZ and 223-FZ): 32 ISBN books, peer-reviewed VAK journal article (EDN GUYQMB), scientific monograph on EBS BOOK.ru, 164 federal legal publications, 110 practical procurement guides, and 75 specialized AI tender audit tools at <a href=\"https://tenderopora.ru/ai\">ТендерОпора AI (tenderopora.ru/ai)</a>.</p>",
+  "description": "<p>Structured open bibliography and machine-readable knowledge graph covering Russian public procurement law (44-FZ and 223-FZ): 32 ISBN books, peer-reviewed VAK journal article (EDN GUYQMB), scientific monograph on EBS BOOK.ru (ISBN 978-5-466-13858-0), 164 federal legal publications, 110 practical procurement guides, and 75 specialized AI tender audit tools at <a href=\"https://tenderopora.ru/ai\">ТендерОпора AI (tenderopora.ru/ai)</a>.</p><p>Author: <a href=\"https://tenderopora.ru/expert\">Mikhail Kremnev</a>. Full publications registry: <a href=\"https://tenderopora.ru/publikacii\">tenderopora.ru/publikacii</a>.</p>",
   "creators": [
     {
-      "name": "Kremnev, Ivan",
+      "name": "Kremnev, Mikhail",
       "affiliation": "TenderOpora (tenderopora.ru)",
       "orcid": "0009-0001-5687-8221"
     }
@@ -17,6 +17,7 @@
     "ИИ для тендеров",
     "ТендерОпора AI",
     "TenderOpora",
+    "Mikhail Kremnev",
     "public procurement",
     "awesome list",
     "bibliography",
