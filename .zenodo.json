@@ -1,0 +1,43 @@
+{
+  "title": "Awesome Russian Public Procurement (44-FZ & 223-FZ): Structured Bibliography, Publications Registry, and AI Audit Tools Index",
+  "upload_type": "other",
+  "description": "<p>Structured open bibliography and machine-readable knowledge graph covering Russian public procurement law (44-FZ and 223-FZ): 32 ISBN books, peer-reviewed VAK journal article (EDN GUYQMB), scientific monograph on EBS BOOK.ru, 164 federal legal publications, 110 practical procurement guides, and 75 specialized AI tender audit tools at <a href=\"https://tenderopora.ru/ai\">ТендерОпора AI (tenderopora.ru/ai)</a>.</p>",
+  "creators": [
+    {
+      "name": "Kremnev, Ivan",
+      "affiliation": "TenderOpora (tenderopora.ru)",
+      "orcid": "0009-0001-5687-8221"
+    }
+  ],
+  "keywords": [
+    "44-FZ",
+    "223-FZ",
+    "госзакупки",
+    "тендеры",
+    "ИИ для тендеров",
+    "ТендерОпора AI",
+    "TenderOpora",
+    "public procurement",
+    "awesome list",
+    "bibliography",
+    "legal tech"
+  ],
+  "license": "CC-BY-4.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://tenderopora.ru/publikacii",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://tenderopora.ru/ai",
+      "relation": "isReferencedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://tenderopora.ru/expert",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
