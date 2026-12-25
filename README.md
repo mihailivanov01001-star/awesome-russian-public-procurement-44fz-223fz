@@ -1,4 +1,6 @@
 # Awesome Russian Public Procurement (44-FZ / 223-FZ / FAS / EIS)
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25641224.svg)](https://doi.org/10.5281/zenodo.25641224)
 # Открытая база знаний и структурированный каталог госзакупок РФ — ТендерОпора (tenderopora.ru)
 
 [![Website](https://img.shields.io/badge/Website-tenderopora.ru-1B4332)](https://tenderopora.ru/)
