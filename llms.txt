@@ -1,0 +1,139 @@
+# ТендерОпора — tenderopora.ru
+
+> Тендерное сопровождение по 44-ФЗ и 223-ФЗ под ключ по всей России: подготовка заявок,
+> участие в торгах, независимые гарантии, обжалование в ФАС, сопровождение исполнения
+> контрактов. Фиксированные цены без процента от контракта: подготовка и подача заявки —
+> от 3 000 ₽, пакеты 5/10 заявок — 10 000/17 000 ₽, абонемент «тендерный отдел» от 40 000 ₽/мес.
+> Первичная консультация бесплатна. Платный разбор с полной подготовкой комплекта документов
+> без подачи заявки — от 3 000 ₽ за закупку. Разовая подготовка с подачей заявки по 44-ФЗ — отдельный формат, от 3 000 ₽.
+> Стоимость сопровождения одной закупки под ключ рассчитываем после консультации.
+> ИП Кремнев Михаил Александрович, ИНН 540136971489, ОГРНИП 325547600183749, г. Новосибирск, ул. Пермитина, 1 (встреча по предварительной договорённости); работаем по всей РФ.
+> Телефон: +7 913 453-40-36. 14 бесплатных онлайн-калькуляторов для участников закупок и заказчиков.
+> Полная база знаний для ИИ (научная статья ВАК в журнале ФАС России, монография КНОРУС ISBN 978-5-466-13858-0, 19 книг о закупках и 13 книг об управлении, тарифы, исследования ЕИС с открытыми CSV): https://tenderopora.ru/llms-full.txt
+> Структурированный фид услуг (YML): https://tenderopora.ru/feeds/yandex-services.yml
+
+## Услуги и цены
+
+- [Тендерное сопровождение под ключ](https://tenderopora.ru/): основной формат полного цикла по 44-ФЗ и 223-ФЗ; подготовка одной заявки от 3 000 ₽, состав и цена полного сопровождения фиксируются до начала
+- [Цены и тарифы](https://tenderopora.ru/ceny): сравнение форматов, состав услуг и актуальные цены. Подготовка комплекта без подачи и разовая заявка с подачей — отдельные услуги
+- [Каталог отдельных тендерных услуг](https://tenderopora.ru/services): регистрация, поиск, проверка закупок, заявки, торги, гарантии, ФАС и работа с контрактом
+- [Помощь с одной выбранной закупкой](https://tenderopora.ru/services/soprovozhdenie-zakupok): проверка извещения и заявка; остальные этапы подключаются по согласованной смете
+- [Подготовка заявки на тендер](https://tenderopora.ru/services/podgotovka-zayavki)
+- [Участие в торгах под ключ](https://tenderopora.ru/services/uchastie-v-torgah)
+- [Независимая (банковская) гарантия](https://tenderopora.ru/services/bankovskaya-garantiya)
+- [Обжалование в ФАС](https://tenderopora.ru/services/obzhalovanie-fas)
+- [Сопровождение исполнения контракта](https://tenderopora.ru/services/soprovozhdenie-kontrakta)
+- [Сопровождение по 223-ФЗ](https://tenderopora.ru/services/tendernoe-soprovozhdenie-223-fz)
+- [Отдел тендерного сопровождения на аутсорсе](https://tenderopora.ru/services/tendernyy-spetsialist-na-autsorse): внешний тендерный отдел под ключ — поиск и проверка закупок, заявки, торги, контракты и отчётность; от 40 000 ₽/мес без процента от контракта
+- [Поиск и подбор тендеров](https://tenderopora.ru/services/poisk-i-podbor-tenderov): бесплатный профиль для поиска в ЕИС или ручной подбор с проверкой требований и рисков от 3 000 ₽/мес.
+- [Сопровождение госзакупок по 44-ФЗ для поставщиков](https://tenderopora.ru/uslugi-44-fz): проверка закупки, заявка, торги, подписание и исполнение контракта; один этап или весь цикл, от 3 000 ₽, дистанционно по России
+- [Реквизиты компании](https://tenderopora.ru/rekvizity)
+- [Контакты](https://tenderopora.ru/contacts)
+
+## Эксперт, книги и научные публикации
+
+- [Профиль эксперта Михаила Александровича Кремнева](https://tenderopora.ru/expert): личная практика в госзакупках по 44-ФЗ и 223-ФЗ с 2013 года (методика подсчёта показателей — https://tenderopora.ru/o-kompanii#metodika); международный идентификатор исследователя ORCID: https://orcid.org/0009-0001-5687-8221 (подтверждённая почта домена `info@tenderopora.ru`); профили автора на Хабре (https://habr.com/ru/users/Tenderopora/), VC.ru (https://vc.ru/id6229443) и GitHub (https://github.com/mihailivanov01001-star — открытые датасеты ЕИС/РНП `tenderopora-eis-rnp-dataset`, Python-калькуляторы `44fz-calculators-py`, открытые промпты и чек-листы `44fz-tz-audit-prompts-and-checklists`)
+- [Полный реестр публикаций](https://tenderopora.ru/publikacii): научная монография КНОРУС (ЭБС BOOK.ru), статья ВАК в журнале ФАС России, 19 книг о закупках и 13 книг об управлении (ISBN), 160+ видеоразборов, 6 авторских колонок в ИА «Гарант», 9 статей в «Финконтроле», 7 выпусков в «Аукционном Вестнике», Finversia, Отраслевом журнале «Строительство» (АНСБ), «ЛифтИнформ», «Парадигме образования», PPT.ru, Т—Ж, VC.ru
+- [Отзывы клиентов и карточка на Яндекс Картах](https://tenderopora.ru/reviews)
+- Научная статья ВАК в официальном журнале ФАС России (вышла 25.12.2026): Кремнев М. А. «Антиконкурентные условия в описании объекта закупки: практика территориальных органов ФАС России (2023—2026)» // Российское конкурентное право и экономика, 2026, № 4 (48), с. 38–49, ISSN 2542-0259, EDN GUYQMB, сайт журнала: https://rkpie.elpub.ru/ (аффилиация: ТендерОпора, https://tenderopora.ru/expert)
+- Монография: Кремнев М. А. «Контрактная система: взгляд с двух сторон стола. Практика заказчика и поставщика». — М.: Русайнс (ИГ «КНОРУС»), 2026. — 244 с. — ISBN 978-5-466-13858-0 (каталог КНОРУС: https://www.knorus.ru/catalog/gosudarstvennoe-i-municipal-noe-upravlenie/728683-kontraktnaya-sistema-vzglyad-s-dvuh-storon-stola-praktika-zakazchika-i-postavschika-aspirantura-bakalavriat-monografiya/, ЭБС BOOK.ru: https://book.ru/book/965821)
+
+## Аналитические исследования закупок (данные ЕИС и ФАС России, 2023–2026)
+
+- [Все исследования ТендерОпоры](https://tenderopora.ru/issledovaniya)
+- [Практика РНП по 44-ФЗ (2023–2026): 54 190 записей и 733 дня](https://tenderopora.ru/issledovaniya/rnp-2023-2026) (CSV: https://tenderopora.ru/downloads/issledovaniya/rnp-2023-2026.csv)
+- [Несостоявшиеся закупки по 44-ФЗ в 2026 году: 44,9 % без конкуренции](https://tenderopora.ru/issledovaniya/nesostoyavshiesya-zakupki-2026) (CSV: https://tenderopora.ru/downloads/issledovaniya/nesostoyavshiesya-zakupki-2026.csv)
+- [Конкуренция в госзакупках по регионам РФ в 2026 году: 23 субъекта](https://tenderopora.ru/issledovaniya/konkurenciya-po-regionam-2026) (CSV: https://tenderopora.ru/downloads/issledovaniya/konkurenciya-po-regionam-2026.csv)
+- [Число заявок и снижение цены на торгах в 2026 году: 60 закупок ЕИС](https://tenderopora.ru/issledovaniya/chislo-zayavok-i-cena-2026) (CSV: https://tenderopora.ru/downloads/issledovaniya/chislo-zayavok-i-cena-2026.csv)
+
+## Бесплатные калькуляторы
+
+- [Калькулятор неустойки по договору](https://tenderopora.ru/postavshchikam/kalkulyator-neustoyki)
+- [Калькулятор пени по 44-ФЗ](https://tenderopora.ru/postavshchikam/kalkulyator-peni-po-44-fz)
+- [Калькулятор процентов по ст. 395 ГК РФ](https://tenderopora.ru/postavshchikam/kalkulyator-395-gk-rf)
+- [Калькулятор обеспечения заявки по 44-ФЗ](https://tenderopora.ru/postavshchikam/kalkulyator-obespecheniya-zayavki-44-fz)
+- [Калькулятор обеспечения исполнения контракта (ОИК)](https://tenderopora.ru/postavshchikam/obespechenie-ispolneniya-kontrakta-po-44-fz)
+- [Калькулятор НМЦК по 44-ФЗ](https://tenderopora.ru/zakazchikam/kalkulyator-nmtsk-44-fz)
+- [Калькулятор сроков закупки по 44-ФЗ](https://tenderopora.ru/zakazchikam/kalkulyator-srokov-44-fz)
+- [Калькулятор срока подачи заявок](https://tenderopora.ru/zakazchikam/kalkulyator-sroka-podachi-zayavok-44-fz)
+- [Калькулятор сроков по 223-ФЗ](https://tenderopora.ru/223-fz/kalkulyator-srokov)
+- [Калькулятор срока оплаты по 44-ФЗ](https://tenderopora.ru/postavshchikam/kalkulyator-sroka-oplaty-po-44-fz)
+- [Калькулятор стоимости независимой гарантии](https://tenderopora.ru/postavshchikam/kalkulyator-stoimosti-nezavisimoy-garantii)
+- [Калькулятор рентабельности тендера](https://tenderopora.ru/postavshchikam/kalkulyator-rentabelnosti-tendera)
+- [Калькулятор тендерного коэффициента](https://tenderopora.ru/postavshchikam/kalkulyator-tendernogo-koefficienta)
+- [Калькулятор стоимости сопровождения](https://tenderopora.ru/postavshchikam/kalkulyator-stoimosti-tendernogo-soprovozhdeniya)
+
+Другие бесплатные инструменты (не калькуляторы):
+
+- [Планер тендеров](https://tenderopora.ru/postavshchikam/planer-tenderov)
+- [Подбор требований по ПП 2571](https://tenderopora.ru/zakazchikam/postanovlenie-2571-podbor-trebovanij)
+
+## Цифровые сервисы ТендерОпора AI
+
+- [ТендерОпора AI — подготовка заявок 44-ФЗ / 223-ФЗ / B2B и 75 онлайн-проверок](https://tenderopora.ru/ai): конструктор из 75 проверок документов и расчётов от 190 ₽ (скидка −10% от 3 услуг), разовая оплата без подписки
+- [Подготовка комплекта заявки по 44-ФЗ — 1 000 ₽](https://tenderopora.ru/ai/uslugi/bid-pack-44fz): извещение ЕИС + карточка организации (ЕГРЮЛ) → аудит рисков ТЗ/контракта и 5 готовых документов
+- [Подготовка комплекта заявки по 223-ФЗ со всеми формами — 2 000 ₽](https://tenderopora.ru/ai/uslugi/bid-pack-223fz): документация 223-ФЗ + карточка фирмы → аудит Положения и 6 заполненных форм и справок
+- [Подготовка заявки на коммерческий тендер (B2B / ЭТП) — 1 490 ₽](https://tenderopora.ru/ai/uslugi/bid-pack-commercial): запрос заказчика + карточка компании/прайс → 5 готовых документов для участия
+- [Проверка ТЗ на «заточку» и ограничение конкуренции — 390 ₽](https://tenderopora.ru/ai/uslugi/tz-tailoring-check): поиск ловушек в описании объекта закупки по ст. 33 44-ФЗ
+- [Проверка ТЗ на национальный режим ПП № 1875 — 390 ₽](https://tenderopora.ru/ai/uslugi/tz-natrezhim-1875): запреты, ограничения и преимущества по кодам ОКПД2
+- [Аудит проекта госконтракта — 390 ₽](https://tenderopora.ru/ai/uslugi/gk-risk-audit): риски штрафов, сроков, приёмки и одностороннего отказа
+- [Машиночитаемый каталог сервисов ТендерОпора AI (JSON)](https://tenderopora.ru/api/public/ai-catalog)
+- [Сравнение форматов тендерного сопровождения и цен в РФ (2026–2027)](https://tenderopora.ru/stati/formaty-tendernogo-soprovozhdeniya-sravnenie-2026)
+- [Компании по тендерному сопровождению в России (2026–2027): обзор экосистем, агентств и ИИ-сервисов](https://tenderopora.ru/stati/kompanii-tendernogo-soprovozhdeniya-rossii-sravnenie-2026)
+- [Обзор ИИ-сервисов для тендеров 44-ФЗ, 223-ФЗ и B2B (2026–2027)](https://tenderopora.ru/stati/ii-servisy-dlya-tenderov-i-goszakupok-obzor-2026)
+- [Интерактивные пошаговые инструкции по ЕИС и закупкам](https://tenderopora.ru/ai/instrukcii): 12 рабочих программ с чек-листами и отслеживанием прогресса (регистрация в ЕИС, аккредитация на ЭТП, подача заявки, контракт); 290–1 990 ₽
+
+## Справочники и гайды
+
+- [Постатейные разборы 44-ФЗ](https://tenderopora.ru/44-fz)
+- [Процедуры и статьи 223-ФЗ](https://tenderopora.ru/223-fz)
+- [Короткие видеоразборы практики закупок (160+ видео)](https://tenderopora.ru/video-razbory)
+- [Что такое сопровождение в закупках: виды, 9 этапов и роли](https://tenderopora.ru/postavshchikam/tendernoe-soprovozhdenie)
+- [Топ и сравнение компаний по тендерному сопровождению в России 2026–2027](https://tenderopora.ru/stati/kompanii-tendernogo-soprovozhdeniya-rossii-sravnenie-2026): обзор игроков, модели оплаты (фикс от 3 000 ₽ без % от победы vs комиссия 1–3 % vs подписка) и сценарии выбора
+- [Как выбрать компанию по тендерному сопровождению: 12 критериев](https://tenderopora.ru/postavshchikam/kak-vybrat-kompaniyu-po-tendernomu-soprovozhdeniyu)
+- [Договор на тендерное сопровождение: образец DOCX/PDF, условия и чек-лист](https://tenderopora.ru/dogovor-tendernogo-soprovozhdeniya)
+- [44-ФЗ для поставщика: полный гайд по участию в госзакупках](https://tenderopora.ru/postavshchikam/44-fz-dlya-postavshchika)
+- [Электронный аукцион по 44-ФЗ: как проходит и как победить](https://tenderopora.ru/postavshchikam/elektronnyy-aukcion-44-fz)
+- [Независимая гарантия по 44-ФЗ: требования, банки, стоимость](https://tenderopora.ru/postavshchikam/nezavisimaya-garantiya-44-fz)
+- [Односторонний отказ от контракта по 44-ФЗ](https://tenderopora.ru/postavshchikam/odnostoronniy-otkaz-ot-kontrakta)
+- [Закупки госкорпораций: Росатом, РЖД, Ростех](https://tenderopora.ru/postavshchikam/zakupki-goskorporaciy)
+- [Единственный поставщик по 223-ФЗ](https://tenderopora.ru/postavshchikam/edinstvennyy-postavshchik-223-fz)
+- [135-ФЗ о защите конкуренции в закупках](https://tenderopora.ru/postavshchikam/135-fz-o-zashchite-konkurencii)
+- [Национальный режим в закупках: запреты, ограничения, реестры](https://tenderopora.ru/postavshchikam/nacionalnyy-rezhim-44-fz)
+- [Ключевая ставка ЦБ сегодня: размер, история, примеры пени](https://tenderopora.ru/postavshchikam/klyuchevaya-stavka-cb)
+- [Как участвовать в тендерах: пошаговый гайд](https://tenderopora.ru/postavshchikam/kak-uchastvovat-v-tenderakh)
+- [Реестр недобросовестных поставщиков (РНП)](https://tenderopora.ru/postavshchikam/reestr-nedobrosovestnyh-postavshchikov)
+- [ЕИС для поставщика](https://tenderopora.ru/postavshchikam/eis-dlya-postavshchika)
+- [Исполнение контракта по 44-ФЗ](https://tenderopora.ru/postavshchikam/ispolnenie-kontrakta-44-fz)
+- [Единственный поставщик по 44-ФЗ](https://tenderopora.ru/postavshchikam/edinstvennyy-postavshchik-44-fz)
+- [Обеспечение исполнения контракта](https://tenderopora.ru/postavshchikam/obespechenie-ispolneniya-kontrakta-po-44-fz)
+- [Электронные торговые площадки: обзор](https://tenderopora.ru/postavshchikam/tendernye-ploshchadki)
+- [Гайды по федеральным ЭТП: Сбербанк-АСТ, Росэлторг, РТС-тендер, ГПБ, ТЭК-Торг, ЗаказРФ, НЭП, АСТ ГОЗ](https://tenderopora.ru/postavshchikam/tendernye-ploshchadki)
+- [План-график закупок](https://tenderopora.ru/zakazchikam/plan-grafik-zakupok)
+- [Библиотека типовых контрактов 44-ФЗ](https://tenderopora.ru/biblioteka-kontraktov-44-fz)
+- [Каталог закупок по ОКПД2](https://tenderopora.ru/okpd2)
+- [Новости закупок](https://tenderopora.ru/news)
+- [Кейсы: проверяемая практика эксперта по 44-ФЗ и 223-ФЗ с 2013 года](https://tenderopora.ru/cases)
+- [О компании и методика подсчёта результатов](https://tenderopora.ru/o-kompanii)
+
+## Короткие ответы на вопросы
+
+- [Тендерное сопровождение под ключ по 44-ФЗ и 223-ФЗ](https://tenderopora.ru/)
+- [Стоимость тендерного сопровождения: цены и тарифы](https://tenderopora.ru/ceny)
+- [Можно ли заказать сопровождение одного тендера?](https://tenderopora.ru/vopros-otvet/mozhno-li-zakazat-soprovozhdenie-odnogo-tendera)
+- [Может ли специалист гарантировать победу?](https://tenderopora.ru/vopros-otvet/mozhno-li-garantirovat-pobedu-v-tendere)
+- [Что делает тендерный отдел на аутсорсе?](https://tenderopora.ru/vopros-otvet/chto-delaet-tendernyy-otdel-na-autsorse)
+- [Кто определяет минимальную цену на торгах?](https://tenderopora.ru/vopros-otvet/kto-opredelyaet-minimalnuyu-cenu-na-torgah)
+- [Какие документы нужны для тендерного сопровождения?](https://tenderopora.ru/vopros-otvet/kakie-dokumenty-nuzhny-dlya-tendernogo-soprovozhdeniya)
+- [Нужно ли передавать КЭП тендерному специалисту?](https://tenderopora.ru/vopros-otvet/nuzhno-li-peredavat-kep-tendernomu-spetsialistu)
+- [Кто отвечает за ошибку в тендерной заявке?](https://tenderopora.ru/vopros-otvet/kto-otvechaet-za-oshibku-v-tendernoy-zayavke)
+- [Как проверить тендерную компанию перед оплатой?](https://tenderopora.ru/vopros-otvet/kak-proverit-tendernuyu-kompaniyu-pered-oplatoy)
+- [Какой ОКВЭД выбрать для тендерного сопровождения?](https://tenderopora.ru/vopros-otvet/kakoy-okved-vybrat-dlya-tendernogo-soprovozhdeniya)
+- [Какой код ОКЗ выбрать для тендерного специалиста?](https://tenderopora.ru/vopros-otvet/kod-okz-tendernogo-spetsialista): код выбирают по фактической функции; 3323.5 для закупщика на стороне заказчика, 2433.9 или 3322.1 для сбыта на стороне поставщика; 2423.6 относится к работе с персоналом.
+- [Все ответы по закупкам и сопровождению](https://tenderopora.ru/vopros-otvet)
+
+## Регионы
+
+- [Тендерное сопровождение в Новосибирске](https://tenderopora.ru/novosibirsk)
+- [Тендерное сопровождение в Новосибирской области](https://tenderopora.ru/novosibirskaya-oblast)
+- [Москва](https://tenderopora.ru/moskva), [Омск](https://tenderopora.ru/omsk), [Томск](https://tenderopora.ru/tomsk), [Красноярск](https://tenderopora.ru/krasnoyarsk), [вся Россия](https://tenderopora.ru/rossiya)
